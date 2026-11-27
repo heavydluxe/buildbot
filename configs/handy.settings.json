@@ -1,5 +1,6 @@
 {
   "settings": {
+    "airpods_mode": false,
     "always_on_microphone": false,
     "app_language": "en-US",
     "append_trailing_space": false,
@@ -49,12 +50,14 @@
     "history_limit": 5,
     "hold_threshold_ms": 300,
     "keyboard_implementation": "handy_keys",
+    "language_detection": "when_needed",
+    "language_detection_window_secs": 5,
     "lazy_stream_close": false,
     "log_level": "debug",
+    "long_form_chunking": true,
     "model_unload_timeout": "min5",
     "mute_while_recording": true,
     "onboarding_completed": true,
-    "ort_accelerator": "auto",
     "overlay_position": "top",
     "overlay_style": "live",
     "paste_delay_after_ms": 60,
@@ -94,6 +97,7 @@
     "post_process_providers": [
       {
         "allow_base_url_edit": false,
+        "api_format": "openai",
         "base_url": "https://api.openai.com/v1",
         "id": "openai",
         "label": "OpenAI",
@@ -102,6 +106,7 @@
       },
       {
         "allow_base_url_edit": false,
+        "api_format": "openai",
         "base_url": "https://api.z.ai/api/paas/v4",
         "id": "zai",
         "label": "Z.AI",
@@ -110,6 +115,7 @@
       },
       {
         "allow_base_url_edit": false,
+        "api_format": "openai",
         "base_url": "https://openrouter.ai/api/v1",
         "id": "openrouter",
         "label": "OpenRouter",
@@ -118,6 +124,7 @@
       },
       {
         "allow_base_url_edit": false,
+        "api_format": "anthropic",
         "base_url": "https://api.anthropic.com/v1",
         "id": "anthropic",
         "label": "Anthropic",
@@ -126,6 +133,7 @@
       },
       {
         "allow_base_url_edit": false,
+        "api_format": "openai",
         "base_url": "https://api.groq.com/openai/v1",
         "id": "groq",
         "label": "Groq",
@@ -134,6 +142,7 @@
       },
       {
         "allow_base_url_edit": false,
+        "api_format": "openai",
         "base_url": "https://api.cerebras.ai/v1",
         "id": "cerebras",
         "label": "Cerebras",
@@ -142,6 +151,7 @@
       },
       {
         "allow_base_url_edit": false,
+        "api_format": "openai",
         "base_url": "apple-intelligence://local",
         "id": "apple_intelligence",
         "label": "Apple Intelligence",
@@ -150,6 +160,7 @@
       },
       {
         "allow_base_url_edit": false,
+        "api_format": "openai",
         "base_url": "https://bedrock-mantle.us-east-1.api.aws/v1",
         "id": "bedrock_mantle",
         "label": "AWS Bedrock (Mantle)",
@@ -158,6 +169,7 @@
       },
       {
         "allow_base_url_edit": true,
+        "api_format": "openai",
         "base_url": "http://localhost:11434/v1",
         "id": "custom",
         "label": "Custom",
@@ -173,11 +185,14 @@
     "selected_microphone": null,
     "selected_model": "handy-computer/parakeet-unified-en-0.6b-gguf/parakeet-unified-en-0.6b-Q8_0.gguf",
     "selected_output_device": null,
-    "settings_schema_version": 2,
+    "settings_schema_version": 3,
     "shortcut_activation": "hold_or_toggle",
     "show_tray_icon": true,
     "show_whats_new_on_update": true,
     "sound_theme": "marimba",
+    "spoken_languages": [
+      "en"
+    ],
     "start_hidden": true,
     "theme": "system",
     "transcribe_accelerator": "auto",
